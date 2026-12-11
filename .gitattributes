@@ -1,0 +1,12 @@
+# Keep BIDS metadata sidecars and HTML reports in regular Git (never git-annex)
+*.html annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.json annex.largefiles=nothing
+participants.tsv annex.largefiles=nothing
+*_channels.tsv annex.largefiles=nothing
+*_events.tsv annex.largefiles=nothing
+*_scans.tsv annex.largefiles=nothing
+*_electrodes.tsv annex.largefiles=nothing
+*_beh.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
