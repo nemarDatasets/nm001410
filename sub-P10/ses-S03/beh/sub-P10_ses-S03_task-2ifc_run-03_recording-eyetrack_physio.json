@@ -1,0 +1,25 @@
+{
+  "TaskName": "2ifc",
+  "TaskDescription": "Two-interval forced-choice visual motion coherence discrimination with continuous EyeLink 1000 pupillometry and gaze tracking.",
+  "SamplingFrequency": 1000.0,
+  "StartTime": 0.0,
+  "Manufacturer": "SR Research",
+  "ManufacturersModelName": "EyeLink 1000",
+  "Columns": [
+    "gaze_x",
+    "gaze_y",
+    "pupil_size"
+  ],
+  "gaze_x": {
+    "Description": "Horizontal gaze position on 1024x768 CRT display (gaze x)",
+    "Units": "px"
+  },
+  "gaze_y": {
+    "Description": "Vertical gaze position on 1024x768 CRT display (gaze y)",
+    "Units": "px"
+  },
+  "pupil_size": {
+    "Description": "Pupil size measured by EyeLink 1000 (pupil size)",
+    "Units": "a.u."
+  }
+}

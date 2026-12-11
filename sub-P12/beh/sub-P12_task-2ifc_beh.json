@@ -1,0 +1,30 @@
+{
+  "sessionnr": {
+    "Description": "Experimental session index"
+  },
+  "blocknr": {
+    "Description": "Block index within session"
+  },
+  "trialnr": {
+    "Description": "Trial index within block"
+  },
+  "stim": {
+    "Description": "Stimulus motion strength direction (-1 reference stronger, 1 test stronger)"
+  },
+  "coherence": {
+    "Description": "Motion coherence difference level"
+  },
+  "difficulty": {
+    "Description": "Ordinal difficulty level (1 hardest to 5 easiest)"
+  },
+  "resp": {
+    "Description": "Observer binary choice (-1 or 1)"
+  },
+  "rt": {
+    "Description": "Response time from interval 2 offset",
+    "Units": "s"
+  },
+  "correct": {
+    "Description": "Choice accuracy (0 error, 1 correct)"
+  }
+}

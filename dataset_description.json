@@ -1,0 +1,28 @@
+{
+  "Name": "Urai AE, Braun A, Donner THD. (2017) Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8: 14637.",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Anne Urai",
+    "Anke Braun",
+    "Tobias Donner"
+  ],
+  "HowToAcknowledge": "Please cite Urai, A. E., Braun, A., & Donner, T. H. (2017). Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8, 14637 (doi:10.1038/ncomms14637) and Figshare v8 (doi:10.6084/m9.figshare.4300043.v8).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/ncomms14637",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337963/",
+    "https://doi.org/10.6084/m9.figshare.4300043.v8"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.4300043.v8",
+      "URL": "https://doi.org/10.6084/m9.figshare.4300043.v8",
+      "Version": "8"
+    }
+  ],
+  "EthicsApprovals": [
+    "The ethics committee at the University of Amsterdam approved the study, and all observers gave their informed consent."
+  ]
+}

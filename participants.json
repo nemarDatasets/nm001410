@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Anonymized observer identifier (sub-P01..sub-P27)"
+  },
+  "n_sessions": {
+    "Description": "Number of converted experimental sessions"
+  },
+  "n_runs": {
+    "Description": "Number of converted EyeLink 1000 continuous eye-tracking runs"
+  },
+  "duration_hours": {
+    "Description": "Total continuous eye-tracking and pupillometry recording duration",
+    "Units": "h"
+  }
+}
