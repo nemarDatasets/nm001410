@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Urai AE, Braun A, Donner THD. (2017) Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8: 14637.",
+  "description": "Pupillometry, gaze, and behavioral data from 27 healthy observers performing a two-interval forced-choice motion discrimination task across multiple sessions. The dataset supports investigation of how pupil-linked arousal relates to decision uncertainty and how it shapes serial choice bias. It includes continuous EyeLink 1000 pupil and gaze recordings and trial-level behavioral tables in BIDS format.",
+  "methods_description": "Pupil size and horizontal/vertical gaze position were recorded with an SR Research EyeLink 1000 eye tracker while observers viewed a 1024x768 CRT display during a two-interval forced-choice motion discrimination task. Data comprise 1648 blocks across seven sessions per participant, converted from the original EyeLink EDF/ASC files and trial-level CSV data.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Anne Urai": {
       "orcid": "0000-0001-5270-6513"
@@ -10,6 +15,33 @@
     },
     "Tobias Donner": {}
   },
+  "keywords": [
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "Arousal",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
+    },
+    {
+      "term": "decision uncertainty"
+    },
+    {
+      "term": "serial choice bias"
+    },
+    {
+      "term": "motion discrimination"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.4300043.v8",
@@ -32,47 +64,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Urai AE, Braun A, Donner THD. (2017) Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8: 14637.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "2.66 GB (1635 files)"
   ],
   "formats": [
     ".gz",
+    ".html",
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "This dataset contains continuous pupillometry and gaze recordings together with trial-level behavioral data from 27 healthy observers performing a two-interval forced-choice motion discrimination task. It was collected to study how pupil-linked arousal relates to decision uncertainty and how it shapes serial choice bias. The BIDS conversion includes EyeLink 1000 recordings across seven sessions per participant.",
-  "methods_description": "Pupil size and gaze position were recorded with an SR Research EyeLink 1000 eye tracker while observers performed a two-interval forced-choice motion discrimination task on a 1024x768 CRT display. Recordings were converted from the upstream EyeLink .edf and .asc files, and behavioral decisions were converted from the trial-level CSV table.",
-  "keywords": [
-    {
-      "term": "pupillometry"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "decision making"
-    },
-    {
-      "term": "arousal"
-    },
-    {
-      "term": "decision uncertainty"
-    },
-    {
-      "term": "serial choice bias"
-    },
-    {
-      "term": "motion discrimination"
-    }
   ],
   "source_hash": "48e8fd7d866b137d230c7c62a04c64f04a23b8582dc72dc0500045263531be35"
 }
