@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001410-blue)](https://doi.org/10.82901/nemar.nm001410)
+
 # Urai AE, Braun A, Donner THD. (2017) Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8: 14637.
 
 Source repository: https://doi.org/10.6084/m9.figshare.4300043.v8 (`doi:10.6084/m9.figshare.4300043.v8`, Version `8`, Licence: `CC-BY-4.0`).
