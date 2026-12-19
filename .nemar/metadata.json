@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Urai AE, Braun A, Donner THD. (2017) Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias. Nature Communications, 8: 14637.",
-  "description": "Pupillometry, gaze, and behavioral data from 27 healthy observers performing a two-interval forced-choice motion discrimination task across multiple sessions. The dataset supports investigation of how pupil-linked arousal relates to decision uncertainty and how it shapes serial choice bias. It includes continuous EyeLink 1000 pupil and gaze recordings and trial-level behavioral tables in BIDS format.",
-  "methods_description": "Pupil size and horizontal/vertical gaze position were recorded with an SR Research EyeLink 1000 eye tracker while observers viewed a 1024x768 CRT display during a two-interval forced-choice motion discrimination task. Data comprise 1648 blocks across seven sessions per participant, converted from the original EyeLink EDF/ASC files and trial-level CSV data.",
+  "description": "Continuous pupillometry and gaze recordings with trial-level behavioral data from 27 healthy observers performing a two-interval forced-choice motion discrimination task. The dataset supports investigation of how pupil-linked arousal relates to decision uncertainty and how it alters serial choice bias. Recordings were acquired with an EyeLink 1000 across seven sessions per participant and total about 206 hours.",
+  "methods_description": "Eye position and pupil size were recorded with an SR Research EyeLink 1000 eyetracker while observers viewed a 1024x768 CRT display during a two-interval forced-choice motion discrimination task (1648 blocks across sessions S01-S07). Behavioral decisions were recorded trial by trial. The BIDS conversion decoded the original EyeLink .edf/.asc files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,7 +77,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "48e8fd7d866b137d230c7c62a04c64f04a23b8582dc72dc0500045263531be35"
+  "source_hash": "fef4487127dadd250172b00c89961d97946b84799dbc085b21dc37ff16d1099a"
 }
